@@ -1,0 +1,2 @@
+"""Fundacion compartida del sistema."""
+

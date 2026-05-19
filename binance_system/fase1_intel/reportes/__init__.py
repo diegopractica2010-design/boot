@@ -1,0 +1,2 @@
+"""Reportes y vistas resumen."""
+
